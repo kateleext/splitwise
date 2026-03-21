@@ -1,4 +1,4 @@
-module github.com/kate/splitwise-cli
+module github.com/kateleext/splitwise
 
 go 1.25.5
 

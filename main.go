@@ -177,10 +177,10 @@ func parseFlags(args []string) map[string]string {
 }
 
 func printHelp() {
-	fmt.Print(`splitwise-cli — Query your Splitwise data from the terminal
+	fmt.Print(`splitwise — Query your Splitwise data from the terminal
 
 Usage:
-  splitwise-cli <command> [flags]
+  splitwise <command> [flags]
 
 Commands:
   expenses      List your expenses (JSON)
@@ -205,24 +205,22 @@ General Flags:
   --help              Show this help message
 
 Examples:
-  splitwise-cli expenses
-  splitwise-cli expenses --limit 50 --dated-after 2024-06-01
-  splitwise-cli expenses --group-id 12345
-  splitwise-cli friends
-  splitwise-cli groups
-  splitwise-cli me
-  splitwise-cli expenses | jq '.expenses[].description'
+  splitwise expenses
+  splitwise expenses --limit 50 --dated-after 2024-06-01
+  splitwise expenses --group-id 12345
+  splitwise friends
+  splitwise groups
+  splitwise me
+  splitwise expenses | jq '.expenses[].description'
 
 Authentication:
   On first use, a browser window opens for Splitwise OAuth login.
   Token is saved to ~/.config/splitwise-cli/token.json
   Use "login" to re-authenticate or "logout" to clear credentials.
 
-Installation:
-  macOS (Homebrew):  brew install kate/tap/splitwise-cli
-  macOS (manual):    make install  (copies to /usr/local/bin)
-  Windows:           Download .exe from Releases, add to PATH
-  go install:        go install github.com/kate/splitwise-cli@latest
+Install:
+  go install github.com/kateleext/splitwise@latest
+  brew install kateleext/tap/splitwise
 `)
 }
 
